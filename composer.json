@@ -19,7 +19,8 @@
         "class": "SimpleID\\Composer\\ModuleInstallerPlugin"
     },
     "require-dev": {
-        "consolidation/robo": " ^5.2.3"
+        "composer/composer": "^2.0",
+        "consolidation/robo": "^5.2.3"
     },
     "scripts": {
         "clean": [ "@composer install", "robo clean" ],

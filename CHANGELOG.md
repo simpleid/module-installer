@@ -2,7 +2,7 @@
 
 All notable changes to this project will be documented in this file.
 
-## Unreleased
+## Version 2.0.2
 
 - Fixed: Undefined property: Composer\Composer::$getInstallationManager
 

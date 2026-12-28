@@ -39,7 +39,7 @@ class ModuleInstallerPlugin implements PluginInterface {
      * {@inheritdoc}
      */
     public function deactivate(Composer $composer, IOInterface $io) {
-        $composer->getInstallationManager->removeInstaller($this->installer);
+        $composer->getInstallationManager()->removeInstaller($this->installer);
     }
 
     /**
